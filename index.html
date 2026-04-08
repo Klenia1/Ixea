@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Pair Tile Puzzle</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="top-panel">
+        <div class="level-pill">Level <span id="levelNumber">1</span></div>
+        <div id="statusText" class="status-text">Clear all pairs</div>
+      </header>
+
+      <section class="slot-wrapper" aria-label="Slot bar">
+        <div class="slot-header">
+          <span>Slot Bar</span>
+          <span id="slotCounter">0 / 7</span>
+        </div>
+        <div id="slotBar" class="slot-bar"></div>
+      </section>
+
+      <section class="board-wrapper">
+        <div id="board" class="board" aria-label="Layered tile board"></div>
+      </section>
+
+      <footer class="helper-bar">
+        <button id="shuffleBtn" class="helper-btn" type="button">🔀 Shuffle</button>
+        <button id="hintBtn" class="helper-btn" type="button">💡 Hint</button>
+        <button id="undoBtn" class="helper-btn" type="button">↩️ Undo</button>
+      </footer>
+    </main>
+
+    <section id="overlay" class="overlay hidden" aria-live="polite">
+      <div class="popup">
+        <h2 id="popupTitle"></h2>
+        <p id="popupText"></p>
+        <div class="popup-actions" id="popupActions"></div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
